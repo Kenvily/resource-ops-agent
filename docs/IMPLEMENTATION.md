@@ -2,6 +2,8 @@
 
 # Resource Ops Agent · 项目实现说明
 
+简体中文 · [English](IMPLEMENTATION.en.md)
+
 本文描述当前代码与能力边界；配置、命令及排障见 [操作手册](OPERATIONS.md)，项目入口见 [README](../README.md)。
 
 ## 1. 功能与服务边界
