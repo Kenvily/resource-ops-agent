@@ -1,6 +1,7 @@
 <div align="center">
   <img src="frontend/public/app-icon.svg" width="88" height="88" alt="Resource Ops Agent 图标" />
   <h1>Resource Ops Agent</h1>
+  <p>简体中文 · <a href="README.en.md">English</a></p>
   <p><strong>资源观测 · 证据调查 · 决策辅助</strong></p>
   <p>面向 Kubernetes GPU 集群的资源运营平台与只读调查 Agent</p>
   <p><a href="#-快速开始">快速开始</a> · <a href="docs/IMPLEMENTATION.md">实现说明</a> · <a href="docs/OPERATIONS.md">操作与部署</a></p>

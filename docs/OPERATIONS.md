@@ -2,6 +2,8 @@
 
 # Resource Ops Agent · 操作与部署
 
+简体中文 · [English](OPERATIONS.en.md)
+
 命令均从仓库根目录执行。首次安装见 [README](../README.md)，数据及设计见 [实现说明](IMPLEMENTATION.md)。完整配置以 [`.env.example`](../.env.example) 和 [`Settings`](../backend/app/core/config.py) 为准；保留已有 `.env`，修改后重启。
 
 ## 1. 启停与开发
